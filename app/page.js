@@ -317,7 +317,12 @@ Takshar Complex, Amarpath, Butwal
 <p>
 📞 +977-9705395897
 </p>
-
+<a
+href="mailto:drokje.adventure@gmail.com"
+className="block mt-2 underline"
+>
+📧 drokje.adventure@gmail.com
+</a>
 
 <div className="mt-8 flex justify-center gap-6">
 
